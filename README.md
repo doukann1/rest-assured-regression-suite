@@ -1,6 +1,7 @@
 # TaskFlow API — Rest Assured Otomatik Regresyon Test Projesi
 
 > **Yazılım Test Mühendisliği Vize Proje Ödevi**  
+> **Hazırlayan:** Doğukan Kaya (`24118014`)  
 > Java 21, Maven, JUnit 5 ve Rest Assured kullanılarak geliştirilmiş tam otomatik REST API regresyon test çerçevesi ve gömülü TaskFlow REST servisi.
 
 ---
