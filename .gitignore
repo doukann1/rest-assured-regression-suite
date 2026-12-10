@@ -1,0 +1,24 @@
+# Maven & Java build outputs
+target/
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

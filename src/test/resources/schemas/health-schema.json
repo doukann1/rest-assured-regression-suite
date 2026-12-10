@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "HealthResponse",
+  "type": "object",
+  "required": ["status", "service", "version", "taskCount", "timestamp"],
+  "properties": {
+    "status": { "type": "string", "enum": ["UP"] },
+    "service": { "type": "string", "minLength": 1 },
+    "version": { "type": "string", "minLength": 1 },
+    "taskCount": { "type": "integer", "minimum": 0 },
+    "timestamp": { "type": "string", "minLength": 1 }
+  },
+  "additionalProperties": false
+}
